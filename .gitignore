@@ -1,0 +1,13 @@
+# Foundry
+out/
+cache/
+broadcast/
+.ps1
+
+# secrets & env — NEVER commit
+*.env
+.env*
+.secrets/
+
+# misc
+.DS_Store
