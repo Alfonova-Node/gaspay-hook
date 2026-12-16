@@ -15,7 +15,7 @@ Developer tooling / protocol infrastructure (open-source)
 - Email: alfonovakoting@gmail.com
 - Telegram: [TG handle]
 - X: @Alfonodes182
-- GitHub: [repo link — to be published before submission]
+- GitHub: https://github.com/Alfonova-Node
 
 ## What are you building, and who is it for?
 
@@ -47,7 +47,7 @@ Today, a user holding only USDC cannot swap on v4 without first acquiring ETH �
 - Official-USDC hook deployed: `0x6924D761AF12964f18B92992f49916Fe96544080` (tx `0x7ee4879c...8ad9e`, block 70527059)
 - End-to-end demo: mock-USDC pool created, liquidity added, live swap executed with 1% opt-in fee — **fee of 10000 raw USDC verified collected by the hook on-chain** (`0xD4c9D899a6a3b7950a0f5C0d128858f8FDFb8080`)
 - Test suite: 5/5 forge tests pass (opt-in fee charged / non-opt-in free / hook-only fee authorization)
-- Repo: [GitHub link — push before submission]
+- Repo: https://github.com/Alfonova-Node/gaspay-hook (commit `ee885a3`)
 
 ## Most relevant metrics
 
@@ -93,7 +93,7 @@ Testnet stage — honest, verifiable numbers only:
 - Inclusion in v4 hook ecosystem showcases (HookAtlas etc.)
 
 ## Team
-**Agustinus Laben Koting (Alfonova)** — solo builder. Background in smart-contract development and security research (HackerOne researcher). Shipped: the GasPay POC described above; multiple deployed contracts across L2 testnets. GitHub: [profile]. First-time grant applicant — scope deliberately kept small and milestone-tight.
+**Agustinus Laben Koting (Alfonova)** — solo builder. Background in smart-contract development and security research (HackerOne researcher). Shipped: the GasPay POC described above; multiple deployed contracts across L2 testnets. GitHub: https://github.com/Alfonova-Node. First-time grant applicant — scope deliberately kept small and milestone-tight.
 
 ## Have you received prior UF or ecosystem grants?
 No.
